@@ -3,8 +3,20 @@
   "name": "fm.callboard/connector",
   "title": "Callboard",
   "description": "Concert booking intelligence: run and read Promoter Briefs from Claude or ChatGPT.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://www.callboard.fm/docs/mcp",
+  "repository": {
+    "url": "https://github.com/callboardfm/callboard-mcp",
+    "source": "github",
+    "id": "1350325671"
+  },
+  "icons": [
+    {
+      "src": "https://www.callboard.fm/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["256x211"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
@@ -12,7 +24,7 @@
     },
     {
       "type": "sse",
-      "url": "https://api.callboard.fm/sse"
+      "url": "https://api.callboard.fm/sse/"
     }
   ]
 }
